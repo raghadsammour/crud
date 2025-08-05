@@ -1,0 +1,21 @@
+nav{
+    width: 50vw;
+    position: absolute;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    left: 25vw;
+    ul{
+        display: flex;
+        width: 50%;
+        justify-content: space-between;
+        align-items: center;
+        list-style: none;
+        a{
+            color: white;
+            text-decoration: none;
+        }
+    }
+}
